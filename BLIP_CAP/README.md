@@ -69,10 +69,6 @@ The application can be customized through the following parameters in `config.py
 - Display preferences
 
 
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
 ## 🙏 Acknowledgments
 
 - Salesforce for the BLIP model
