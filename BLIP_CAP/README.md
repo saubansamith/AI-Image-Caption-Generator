@@ -31,7 +31,7 @@ Pillow>=8.0.0
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/zawawiAI/BLIP_CAM.git
+git clone https://github.com/saubansamith/BLIP_CAM.git
 cd BLIP_CAM
 ```
 
